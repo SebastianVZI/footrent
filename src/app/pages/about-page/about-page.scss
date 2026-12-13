@@ -1,0 +1,4 @@
+.about { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+p { color: #444; margin: 0; }
+@media (max-width: 768px) { .about { grid-template-columns: 1fr; } }
+.hi { color: var(--accent-dark); margin-right: 10px; }

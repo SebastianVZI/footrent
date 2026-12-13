@@ -1,0 +1,33 @@
+<mat-toolbar class="header">
+  <div class="container inner">
+    <a routerLink="/" class="logo"><fa-icon [icon]="faFutbol" class="ball" />FOOT<span>RENT</span></a>
+
+    <form class="search" role="search">
+      <input type="search" placeholder="Išči kopačke, žoge, rokavice ..." aria-label="Iskanje opreme" />
+      <button type="button" aria-label="Išči"><fa-icon [icon]="faMagnifyingGlass" /></button>
+    </form>
+
+    <nav class="actions">
+      <button type="button" class="action" [matMenuTriggerFor]="accountMenu">
+        <fa-icon [icon]="faUser" class="icon" /><span class="label">Račun</span>
+      </button>
+      <a routerLink="/moje-izposoje" routerLinkActive="active" class="action">
+        <fa-icon [icon]="faCalendarDays" class="icon" /><span class="label">Izposoje</span>
+      </a>
+      <a routerLink="/admin" routerLinkActive="active" class="action">
+        <fa-icon [icon]="faShieldHalved" class="icon" /><span class="label">Admin</span>
+      </a>
+      <a routerLink="/kosarica" routerLinkActive="active" class="action">
+        <span class="icon" matBadge="3" matBadgeSize="medium" matBadgeColor="primary" aria-hidden="true"><fa-icon [icon]="faCartShopping" /></span>
+        <span class="label">Košarica</span>
+      </a>
+    </nav>
+  </div>
+</mat-toolbar>
+
+<mat-menu #accountMenu="matMenu">
+  <a mat-menu-item routerLink="/prijava"><fa-icon [icon]="faRightToBracket" class="menu-icon" />Prijava</a>
+  <a mat-menu-item routerLink="/registracija"><fa-icon [icon]="faUserPlus" class="menu-icon" />Registracija</a>
+  <a mat-menu-item routerLink="/profil"><fa-icon [icon]="faUser" class="menu-icon" />Moj profil</a>
+  <a mat-menu-item routerLink="/"><fa-icon [icon]="faRightFromBracket" class="menu-icon" />Odjava</a>
+</mat-menu>

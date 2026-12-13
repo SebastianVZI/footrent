@@ -1,0 +1,4 @@
+.category { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px; background: var(--black); border-radius: var(--radius); padding: 28px 12px; box-shadow: var(--shadow); transition: background 0.2s, color 0.2s; }
+.category:hover { background: var(--accent); color: var(--white); }
+.emoji { font-size: 44px; }
+.title { font-family: 'Oswald', sans-serif; text-transform: uppercase; font-size: 18px; }

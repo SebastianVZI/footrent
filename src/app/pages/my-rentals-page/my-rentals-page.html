@@ -1,0 +1,35 @@
+<div class="container page">
+  <app-page-header title="Moje izposoje" subtitle="Pozdravljen, Janez! Tukaj so tvoje trenutne in pretekle izposoje."></app-page-header>
+
+  <div class="layout">
+    <app-account-sidebar></app-account-sidebar>
+
+    <section>
+      <div class="stats">
+        <app-stat-card [icon]="faCalendarDays" value="1" label="Aktivne izposoje"></app-stat-card>
+        <app-stat-card [icon]="faCircleCheck" value="12" label="Vse izposoje"></app-stat-card>
+        <app-stat-card [icon]="faPiggyBank" value="186 €" label="Prihranjeno"></app-stat-card>
+      </div>
+
+      <h2 class="section">Aktivne</h2>
+      <div class="list">
+        <app-rental-item code="#1045" status="V obdelavi" statusType="yellow"
+          items="👟 Speed Pro FG kopačke (41), ⚽ Match Ball 2027, 🦵 Shield Lite ščitniki (M)"
+          dates="18. 12. – 20. 12. 2026" price="27,90" [cancellable]="true"></app-rental-item>
+        <app-rental-item code="#1032" status="Potrjeno" statusType="green"
+          items="🧤 Grip Elite golmanske rokavice (9)"
+          dates="14. 12. – 15. 12. 2026" price="6,40" [cancellable]="true"></app-rental-item>
+      </div>
+
+      <h2 class="section">Zaključene</h2>
+      <div class="list">
+        <app-rental-item code="#0987" status="Vrnjeno" statusType="grey"
+          items="🥅 Prenosni gol 3 × 2 m, 👕 Set 10 trening dresov"
+          dates="2. 11. – 4. 11. 2026" price="65,70"></app-rental-item>
+        <app-rental-item code="#0954" status="Preklicano" statusType="orange"
+          items="⚽ Komplet 10 žog za trening"
+          dates="20. 10. – 21. 10. 2026" price="28,00"></app-rental-item>
+      </div>
+    </section>
+  </div>
+</div>

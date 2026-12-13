@@ -1,0 +1,7 @@
+.top-bar { background: var(--accent); color: var(--white); font-size: 13px; font-weight: 600; }
+.items { display: flex; justify-content: space-between; padding-top: 7px; padding-bottom: 7px; }
+fa-icon { margin-right: 6px; }
+@media (max-width: 768px) {
+  .items span:not(:first-child) { display: none; }
+  .items { justify-content: center; }
+}

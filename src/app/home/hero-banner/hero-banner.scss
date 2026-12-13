@@ -1,0 +1,12 @@
+.hero {
+  background:
+    linear-gradient(100deg, rgba(0, 0, 0, 0.92) 35%, rgba(0, 0, 0, 0.35)),
+    repeating-linear-gradient(90deg, #1f6b33 0 80px, #23793a 80px 160px);
+  color: var(--white);
+  padding: 90px 0;
+}
+.content { max-width: 1240px; }
+h1 { font-size: clamp(36px, 6vw, 64px); line-height: 1.05; margin: 16px 0; }
+p { max-width: 520px; font-size: 18px; color: #dcdcdc; }
+.buttons { display: flex; gap: 12px; margin-top: 28px; flex-wrap: wrap; }
+.light { --mat-button-outlined-label-text-color: #ffffff; --mat-button-outlined-outline-color: #ffffff; }

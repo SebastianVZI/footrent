@@ -1,0 +1,5 @@
+.layout { display: grid; grid-template-columns: 2fr 1fr; gap: 20px; align-items: start; }
+.info p { margin: 0 0 8px; }
+.info h3:not(:first-child) { margin-top: 20px; }
+@media (max-width: 768px) { .layout { grid-template-columns: 1fr; } }
+.ci { color: var(--accent-dark); width: 20px; margin-right: 8px; }

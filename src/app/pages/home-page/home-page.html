@@ -1,0 +1,43 @@
+<app-hero-banner></app-hero-banner>
+
+<div class="container">
+  <app-section-title title="Kategorije" link="Vse kategorije"></app-section-title>
+  <div class="categories">
+    <app-category-card title="Kopačke" emoji="👟" slug="kopacke"></app-category-card>
+    <app-category-card title="Žoge" emoji="⚽" slug="zoge"></app-category-card>
+    <app-category-card title="Golman" emoji="🧤" slug="golman"></app-category-card>
+    <app-category-card title="Dresi" emoji="👕" slug="dresi"></app-category-card>
+    <app-category-card title="Ščitniki" emoji="🦵" slug="scitniki"></app-category-card>
+    <app-category-card title="Trening" emoji="🥅" slug="trening"></app-category-card>
+  </div>
+
+  <app-section-title title="Priljubljeno za izposojo"></app-section-title>
+  <div class="grid">
+    <app-product-card name="Speed Pro FG kopačke" brand="Nike" price="4,90" emoji="👟" badge="Novo"></app-product-card>
+    <app-product-card name="Match Ball 2027 – velikost 5" brand="Adidas" price="2,50" emoji="⚽"></app-product-card>
+    <app-product-card name="Grip Elite golmanske rokavice" brand="Puma" price="3,20" emoji="🧤" badge="-20 %"></app-product-card>
+    <app-product-card name="Prenosni gol 3 × 2 m" brand="FootRent" price="9,90" emoji="🥅"></app-product-card>
+  </div>
+
+  <app-promo-banner
+    title="Zimski turnirji – 20 % ceneje"
+    text="Izposoja opreme za dvoranski nogomet do konca januarja s 20 % popustom."
+    button="Izkoristi popust"></app-promo-banner>
+
+  <app-section-title title="Za klube in ekipe"></app-section-title>
+  <div class="grid">
+    <app-product-card name="Set 10 trening dresov" brand="FootRent" price="12,00" emoji="👕" badge="Za klube"></app-product-card>
+    <app-product-card name="Komplet 10 žog za trening" brand="Select" price="14,00" emoji="⚽"></app-product-card>
+    <app-product-card name="Set markerjev in stožcev" brand="FootRent" price="3,00" emoji="🔺"></app-product-card>
+    <app-product-card name="Torba za opremo XL" brand="Adidas" price="2,00" emoji="🎒"></app-product-card>
+  </div>
+
+  <section class="why">
+    <div><span><fa-icon [icon]="faSoap" /></span><h3>Očiščeno in pregledano</h3><p>Vsak kos opreme po vrnitvi očistimo in razkužimo.</p></div>
+    <div><span><fa-icon [icon]="faEuroSign" /></span><h3>Do 90 % ceneje</h3><p>Plačaš samo dneve, ko opremo dejansko uporabljaš.</p></div>
+    <div><span><fa-icon [icon]="faTruckFast" /></span><h3>Hitra dostava</h3><p>Dostava v 1–2 delovnih dneh ali osebni prevzem.</p></div>
+    <div><span><fa-icon [icon]="faRecycle" /></span><h3>Trajnostno</h3><p>Manj kupljene opreme pomeni manj odpadkov.</p></div>
+  </section>
+
+  <app-how-it-works></app-how-it-works>
+</div>

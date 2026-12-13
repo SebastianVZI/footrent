@@ -1,0 +1,15 @@
+.steps { display: flex; gap: 8px; margin-bottom: 24px; flex-wrap: wrap; }
+.steps span { flex: 1; text-align: center; padding: 10px; background: #e6e6e6; border-radius: var(--radius); font-weight: 600; font-size: 14px; color: var(--muted); }
+.steps .active { background: var(--black); color: var(--white); }
+.layout { display: grid; grid-template-columns: 1fr 340px; gap: 24px; align-items: start; }
+.items { display: flex; flex-direction: column; gap: 12px; }
+.options { display: flex; flex-direction: column; gap: 8px; }
+.options mat-radio-button { border: 1px solid var(--border); border-radius: var(--radius); padding: 4px 8px; }
+.oi { color: var(--accent-dark); width: 20px; margin-right: 8px; }
+.summary { position: sticky; top: 16px; }
+.coupon { display: flex; gap: 8px; margin: 14px 0; }
+.coupon input { flex: 1; padding: 10px; border: 1px solid var(--border); border-radius: var(--radius); font: inherit; min-width: 0; }
+
+.summary .total { margin-bottom: 14px; }
+.back { display: block; text-align: center; margin-top: 12px; font-size: 14px; color: var(--muted); }
+@media (max-width: 900px) { .layout { grid-template-columns: 1fr; } .summary { position: static; } }

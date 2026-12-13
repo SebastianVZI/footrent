@@ -1,0 +1,14 @@
+.nav-menu { background: var(--dark); border-top: 1px solid #2a2a2a; position: sticky; top: 0; z-index: 100; box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25); }
+.links { display: flex; gap: 4px; overflow-x: auto; }
+.links a {
+  color: var(--white);
+  padding: 14px 16px;
+  font-family: 'Oswald', sans-serif;
+  text-transform: uppercase;
+  font-size: 15px;
+  white-space: nowrap;
+  border-bottom: 3px solid transparent;
+}
+.links a:hover,
+.links a.active { border-bottom-color: var(--accent); }
+.links .sale { color: var(--orange); }

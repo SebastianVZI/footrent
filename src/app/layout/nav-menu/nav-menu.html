@@ -1,0 +1,12 @@
+<nav class="nav-menu">
+  <div class="container links">
+    <a routerLink="/katalog" [queryParams]="{ kategorija: 'kopacke' }" routerLinkActive="active" [routerLinkActiveOptions]="exact">Kopačke</a>
+    <a routerLink="/katalog" [queryParams]="{ kategorija: 'zoge' }" routerLinkActive="active" [routerLinkActiveOptions]="exact">Žoge</a>
+    <a routerLink="/katalog" [queryParams]="{ kategorija: 'golman' }" routerLinkActive="active" [routerLinkActiveOptions]="exact">Golman</a>
+    <a routerLink="/katalog" [queryParams]="{ kategorija: 'dresi' }" routerLinkActive="active" [routerLinkActiveOptions]="exact">Dresi</a>
+    <a routerLink="/katalog" [queryParams]="{ kategorija: 'scitniki' }" routerLinkActive="active" [routerLinkActiveOptions]="exact">Ščitniki</a>
+    <a routerLink="/katalog" [queryParams]="{ kategorija: 'trening' }" routerLinkActive="active" [routerLinkActiveOptions]="exact">Trening</a>
+    <a routerLink="/katalog" [queryParams]="{ kategorija: 'klubi' }" routerLinkActive="active" [routerLinkActiveOptions]="exact">Oprema za klube</a>
+    <a routerLink="/katalog" [queryParams]="{ kategorija: 'akcija' }" routerLinkActive="active" [routerLinkActiveOptions]="exact" class="sale"><fa-icon [icon]="faTag" /> Akcija</a>
+  </div>
+</nav>

@@ -1,0 +1,43 @@
+<div class="container page">
+  <app-page-header title="Kontakt" subtitle="Imaš vprašanje? Z veseljem ti pomagamo."></app-page-header>
+  <div class="layout">
+    <div class="box">
+      <h3>Pišite nam</h3>
+      <form>
+        <div class="form-row">
+          <mat-form-field appearance="outline">
+            <mat-label>Ime in priimek</mat-label><input matInput />
+            <fa-icon matSuffix [icon]="faUser" />
+          </mat-form-field>
+          <mat-form-field appearance="outline">
+            <mat-label>E-pošta</mat-label><input matInput type="email" />
+            <fa-icon matSuffix [icon]="faEnvelope" />
+          </mat-form-field>
+        </div>
+        <mat-form-field appearance="outline" class="full">
+          <mat-label>Zadeva</mat-label>
+          <mat-select>
+            <mat-option value="izposoja">Vprašanje o izposoji</mat-option>
+            <mat-option value="klub">Ponudba za klube</mat-option>
+            <mat-option value="tehnicno">Tehnična težava</mat-option>
+            <mat-option value="drugo">Drugo</mat-option>
+          </mat-select>
+        </mat-form-field>
+        <mat-form-field appearance="outline" class="full">
+          <mat-label>Sporočilo</mat-label>
+          <textarea matInput rows="5"></textarea>
+        </mat-form-field>
+        <button matButton="filled" type="button" class="big"><fa-icon [icon]="faPaperPlane" />Pošlji sporočilo</button>
+      </form>
+    </div>
+    <div class="box info">
+      <h3>Podatki</h3>
+      <p><fa-icon [icon]="faLocationDot" class="ci" />Športna ulica 10, 1000 Ljubljana</p>
+      <p><fa-icon [icon]="faPhone" class="ci" />01 123 45 67</p>
+      <p><fa-icon [icon]="faEnvelope" class="ci" />info&#64;footrent.si</p>
+      <h3><fa-icon [icon]="faClock" class="ci" />Delovni čas</h3>
+      <p>Pon–Pet: 9.00–19.00</p>
+      <p>Sob: 9.00–13.00</p>
+    </div>
+  </div>
+</div>

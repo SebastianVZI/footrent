@@ -1,0 +1,13 @@
+.categories { display: grid; grid-template-columns: repeat(6, 1fr); gap: 16px; }
+.why { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; margin-top: 56px; text-align: center; }
+.why span { font-size: 26px; width: 64px; height: 64px; border-radius: 50%; background: var(--black); color: var(--accent); display: inline-flex; align-items: center; justify-content: center; }
+.why h3 { font-size: 18px; margin: 8px 0 4px; }
+.why p { color: var(--muted); margin: 0; font-size: 14px; }
+@media (max-width: 900px) {
+  .categories { grid-template-columns: repeat(3, 1fr); }
+  .why { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 480px) {
+  .categories { grid-template-columns: repeat(2, 1fr); }
+  .why { grid-template-columns: 1fr; }
+}

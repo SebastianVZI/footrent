@@ -1,0 +1,17 @@
+<mat-card class="card">
+  <a routerLink="/oprema" class="image">
+    <span class="badge">{{ badge() }}</span>
+    <span class="emoji">{{ emoji() }}</span>
+  </a>
+  <button type="button" class="fav" aria-label="Dodaj med priljubljene"><fa-icon [icon]="faHeart" /></button>
+
+  <mat-card-content class="info">
+    <div class="brand">{{ brand() }}</div>
+    <a routerLink="/oprema" class="name">{{ name() }}</a>
+    <div class="price">{{ price() }} € <small>/ dan</small></div>
+  </mat-card-content>
+
+  <mat-card-actions class="actions">
+    <a matButton="filled" routerLink="/oprema" class="full"><fa-icon [icon]="faCalendarPlus" />Izposodi</a>
+  </mat-card-actions>
+</mat-card>

@@ -1,0 +1,82 @@
+<div class="container page">
+  <app-page-header [title]="naslov()" [crumb]="naslov()" subtitle="Izberi opremo in si jo izposodi že od 1 dneva naprej."></app-page-header>
+
+  <div class="layout">
+    <aside class="filters box">
+      <h3><fa-icon [icon]="faSliders" /> Filtri</h3>
+
+      <div class="filter">
+        <h4>Kategorija</h4>
+        @for (k of kategorije; track k.slug) {
+          <mat-checkbox [checked]="izbrana() === k.slug" (change)="izberiKategorijo(k.slug, $event.checked)">{{ k.ime }}</mat-checkbox>
+        }
+      </div>
+
+      @if (kategorija()?.velikosti?.length) {
+        <div class="filter">
+          <h4>Velikost</h4>
+          <div class="sizes">
+            @for (v of kategorija()!.velikosti; track v) {
+              <span>{{ v }}</span>
+            }
+          </div>
+        </div>
+      }
+
+      <div class="filter">
+        <h4>Znamka</h4>
+        <mat-checkbox>Nike</mat-checkbox>
+        <mat-checkbox>Adidas</mat-checkbox>
+        <mat-checkbox>Puma</mat-checkbox>
+      </div>
+
+      <div class="filter">
+        <h4>Cena na dan (do)</h4>
+        <mat-slider [min]="1" [max]="15" [step]="1" discrete>
+          <input matSliderThumb [value]="8" aria-label="Najvišja cena na dan" />
+        </mat-slider>
+        <div class="range">1 € – 15 €</div>
+      </div>
+
+      <div class="filter">
+        <mat-slide-toggle [checked]="true">Samo razpoložljivo</mat-slide-toggle>
+      </div>
+
+      <button matButton="filled" type="button" class="full"><fa-icon [icon]="faFilter" />Uporabi filtre</button>
+    </aside>
+
+    <section>
+      <div class="toolbar">
+        <span>Najdenih izdelkov: <strong>{{ prikazani().length }}</strong></span>
+        <mat-form-field appearance="outline" class="sort" subscriptSizing="dynamic">
+          <mat-label>Razvrsti po</mat-label>
+          <mat-select value="popular">
+            <mat-option value="popular">Najbolj priljubljeno</mat-option>
+            <mat-option value="price-asc">Cena: od najnižje</mat-option>
+            <mat-option value="price-desc">Cena: od najvišje</mat-option>
+            <mat-option value="new">Najnovejše</mat-option>
+          </mat-select>
+        </mat-form-field>
+      </div>
+
+      @if (izbrana()) {
+        <div class="chips">
+          <mat-chip-set aria-label="Aktivni filtri">
+            <mat-chip>{{ naslov() }}<button matChipRemove (click)="pocisti()" [attr.aria-label]="'Odstrani filter ' + naslov()"><fa-icon [icon]="faXmark" /></button></mat-chip>
+          </mat-chip-set>
+          <a routerLink="/katalog" class="clear">Počisti vse</a>
+        </div>
+      }
+
+      <div class="grid">
+        @for (i of prikazani(); track i.ime) {
+          <app-product-card [name]="i.ime" [brand]="i.znamka" [price]="i.cena" [emoji]="i.emoji" [badge]="i.oznaka"></app-product-card>
+        }
+      </div>
+
+      <nav class="pagination" aria-label="Strani">
+        <span aria-label="Prejšnja"><fa-icon [icon]="faChevronLeft" /></span><span class="active">1</span><span>2</span><span>3</span><span aria-label="Naslednja"><fa-icon [icon]="faChevronRight" /></span>
+      </nav>
+    </section>
+  </div>
+</div>

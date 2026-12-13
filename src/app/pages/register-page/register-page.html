@@ -1,0 +1,29 @@
+<app-auth-card title="Registracija" subtitle="Ustvari račun in začni z izposojo.">
+  <form>
+    <div class="form-row">
+      <mat-form-field appearance="outline"><mat-label>Ime</mat-label><input matInput /></mat-form-field>
+      <mat-form-field appearance="outline"><mat-label>Priimek</mat-label><input matInput /></mat-form-field>
+    </div>
+    <mat-form-field appearance="outline" class="full">
+      <mat-label>E-pošta</mat-label><input matInput type="email" />
+      <fa-icon matSuffix [icon]="faEnvelope" />
+    </mat-form-field>
+    <mat-form-field appearance="outline" class="full">
+      <mat-label>Telefon</mat-label><input matInput type="tel" />
+      <fa-icon matSuffix [icon]="faPhone" />
+    </mat-form-field>
+    <div class="form-row">
+      <mat-form-field appearance="outline">
+        <mat-label>Geslo</mat-label><input matInput type="password" />
+        <mat-hint>Vsaj 8 znakov</mat-hint>
+      </mat-form-field>
+      <mat-form-field appearance="outline">
+        <mat-label>Ponovi geslo</mat-label><input matInput type="password" />
+        <fa-icon matSuffix [icon]="faLock" />
+      </mat-form-field>
+    </div>
+    <mat-checkbox class="terms">Strinjam se s <a class="link" routerLink="/pogosta-vprasanja">pogoji izposoje</a></mat-checkbox>
+    <button matButton="filled" type="button" class="full big"><fa-icon [icon]="faUserPlus" />Ustvari račun</button>
+  </form>
+  <p class="switch">Že imaš račun? <a class="link" routerLink="/prijava">Prijavi se</a></p>
+</app-auth-card>

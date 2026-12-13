@@ -1,0 +1,43 @@
+<div class="container page">
+  <app-page-header title="Košarica izposoje" crumb="Košarica" subtitle="Preveri izbrano opremo in termin izposoje."></app-page-header>
+
+  <div class="steps">
+    <span class="active">1. Košarica</span>
+    <span>2. Prevzem in dostava</span>
+    <span>3. Potrditev</span>
+  </div>
+
+  <div class="layout">
+    <section class="items">
+      <app-cart-item emoji="👟" name="Speed Pro FG kopačke" details="Velikost 41 · 18. 12. – 20. 12. 2026 (3 dni)" price="14,70"></app-cart-item>
+      <app-cart-item emoji="⚽" name="Match Ball 2027 – velikost 5" details="18. 12. – 20. 12. 2026 (3 dni)" price="7,50"></app-cart-item>
+      <app-cart-item emoji="🦵" name="Shield Lite ščitniki" details="Velikost M · 18. 12. – 20. 12. 2026 (3 dni)" price="5,70"></app-cart-item>
+
+      <div class="delivery box">
+        <h3>Način prevzema</h3>
+        <mat-radio-group value="osebni" class="options" aria-label="Način prevzema">
+          <mat-radio-button value="osebni">
+            <fa-icon [icon]="faStore" class="oi" /><strong>Osebni prevzem</strong> – Športna ulica 10, Ljubljana (0,00 €)
+          </mat-radio-button>
+          <mat-radio-button value="dostava">
+            <fa-icon [icon]="faTruckFast" class="oi" /><strong>Dostava na dom</strong> – 1–2 delovna dneva (brezplačno nad 30 €)
+          </mat-radio-button>
+        </mat-radio-group>
+      </div>
+    </section>
+
+    <aside class="summary box">
+      <h3>Povzetek</h3>
+      <div class="summary-line"><span>Izposoja</span><span>27,90 €</span></div>
+      <div class="summary-line"><span>Dostava</span><span>0,00 €</span></div>
+      <div class="summary-line"><span>Varščina (vrne se)</span><span>40,00 €</span></div>
+      <div class="coupon">
+        <input type="text" placeholder="Koda za popust" aria-label="Koda za popust" />
+        <button matButton="outlined" type="button"><fa-icon [icon]="faTicket" />Uporabi</button>
+      </div>
+      <div class="summary-line total"><span>Skupaj</span><span>67,90 €</span></div>
+      <a matButton="filled" routerLink="/potrditev" class="full big"><fa-icon [icon]="faCalendarCheck" />Oddaj rezervacijo</a>
+      <a routerLink="/katalog" class="back"><fa-icon [icon]="faArrowLeft" /> Nadaljuj z brskanjem</a>
+    </aside>
+  </div>
+</div>

@@ -1,0 +1,84 @@
+<div class="container page">
+  <p class="crumbs"><a routerLink="/">Domov</a> / <a routerLink="/katalog">Kopačke</a> / <strong>Speed Pro FG</strong></p>
+
+  <div class="detail">
+    <div class="gallery">
+      <div class="main-image"><span class="badge">Novo</span>👟</div>
+      <div class="thumbs"><span class="active">👟</span><span>👟</span><span>👟</span><span>📦</span></div>
+    </div>
+
+    <div class="info">
+      <div class="brand">Nike</div>
+      <h1>Speed Pro FG kopačke</h1>
+      <div class="rating">
+        <fa-icon [icon]="faStar" /><fa-icon [icon]="faStar" /><fa-icon [icon]="faStar" /><fa-icon [icon]="faStar" /><fa-icon [icon]="faStar" class="empty" />
+        <span>4,3 (24 ocen)</span>
+      </div>
+      <div class="price">4,90 € <small>/ dan</small></div>
+      <p class="desc">Lahke kopačke za naravno travo, primerne za hitre igralce. Oprema je po vsaki izposoji očiščena in pregledana.</p>
+
+      <h4>Izberi velikost (EU)</h4>
+      <div class="sizes">
+        <span>39</span><span>40</span><span class="active">41</span><span>42</span><span class="disabled">43</span><span>44</span>
+      </div>
+
+      <h4>Termin izposoje</h4>
+      <mat-form-field appearance="outline" class="full">
+        <mat-label>Datum od – do</mat-label>
+        <mat-date-range-input [rangePicker]="picker">
+          <input matStartDate placeholder="Začetek" />
+          <input matEndDate placeholder="Konec" />
+        </mat-date-range-input>
+        <mat-hint>npr. 18. 12. 2026 – 20. 12. 2026</mat-hint>
+        <mat-datepicker-toggle matIconSuffix [for]="picker"></mat-datepicker-toggle>
+        <mat-date-range-picker #picker></mat-date-range-picker>
+      </mat-form-field>
+
+      <div class="summary">
+        <div class="summary-line"><span>3 dni × 4,90 €</span><span>14,70 €</span></div>
+        <div class="summary-line"><span>Varščina (vrne se)</span><span>20,00 €</span></div>
+        <div class="summary-line total"><span>Skupaj ob prevzemu</span><strong>34,70 €</strong></div>
+      </div>
+
+      <a matButton="filled" routerLink="/kosarica" class="full big"><fa-icon [icon]="faCalendarPlus" />Dodaj v izposojo</a>
+
+      <ul class="usp">
+        <li><fa-icon [icon]="faBoxesStacked" /> Na zalogi: 5 kosov</li>
+        <li><fa-icon [icon]="faTruckFast" /> Prevzem v poslovalnici ali dostava</li>
+        <li><fa-icon [icon]="faRotateLeft" /> Brezplačen preklic do 24 ur pred izposojo</li>
+      </ul>
+    </div>
+  </div>
+
+  <mat-tab-group class="tabs-section" animationDuration="200ms">
+    <mat-tab label="Opis">
+      <div class="tab-body">
+        <p>Speed Pro FG so lahke kopačke z oprijemom za naravno travo. Zgornji del iz sintetike se hitro prilagodi stopalu, podplat s čepi pa zagotavlja stabilnost pri hitrih spremembah smeri.</p>
+        <p>Vsak par je po vrnitvi očiščen, razkužen in pregledan, preden ga ponovno izposodimo.</p>
+      </div>
+    </mat-tab>
+    <mat-tab label="Specifikacije">
+      <div class="tab-body specs">
+        <div><span>Podlaga</span><strong>Naravna trava (FG)</strong></div>
+        <div><span>Material</span><strong>Sintetika</strong></div>
+        <div><span>Teža</span><strong>190 g</strong></div>
+        <div><span>Stanje</span><strong>Kot novo</strong></div>
+      </div>
+    </mat-tab>
+    <mat-tab label="Ocene (24)">
+      <div class="tab-body">
+        <app-review-item author="Luka" stars="★★★★★" date="2. 12. 2026" text="Odlične kopačke, kot nove. Za turnir idealno!"></app-review-item>
+        <app-review-item author="Nina" stars="★★★★☆" date="25. 11. 2026" text="Malo ožje, priporočam pol številke več."></app-review-item>
+        <app-review-item author="Marko" stars="★★★★☆" date="10. 11. 2026" text="Hitra dostava, čisto in v redu stanje."></app-review-item>
+      </div>
+    </mat-tab>
+  </mat-tab-group>
+
+  <app-section-title title="Podobna oprema"></app-section-title>
+  <div class="grid">
+    <app-product-card name="Predator Club kopačke" brand="Adidas" price="4,50" emoji="👟"></app-product-card>
+    <app-product-card name="Future Play TT kopačke" brand="Puma" price="3,90" emoji="👟" badge="-20 %"></app-product-card>
+    <app-product-card name="Shield Lite ščitniki" brand="Nike" price="1,90" emoji="🦵"></app-product-card>
+    <app-product-card name="Nogometne nogavice" brand="Nike" price="0,90" emoji="🧦"></app-product-card>
+  </div>
+</div>
