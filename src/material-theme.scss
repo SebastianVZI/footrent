@@ -1,0 +1,39 @@
+// Angular Material tema za FootRent (Material 3)
+@use '@angular/material' as mat;
+
+html {
+  height: 100%;
+  @include mat.theme(
+    (
+      color: (
+        primary: mat.$green-palette,
+        tertiary: mat.$orange-palette,
+      ),
+      typography: (
+        plain-family: 'Inter, Arial, sans-serif',
+        brand-family: 'Oswald, sans-serif',
+      ),
+      density: 0,
+    )
+  );
+
+  // Prilagoditve, da se Material komponente ujemajo z barvami FootRent
+  @include mat.button-overrides(
+    (
+      filled-container-color: #00c853,
+      filled-label-text-color: #ffffff,
+      filled-container-shape: 6px,
+      outlined-container-shape: 6px,
+    )
+  );
+  @include mat.card-overrides(
+    (
+      elevated-container-shape: 6px,
+      elevated-container-color: #ffffff,
+    )
+  );
+}
+
+body {
+  color-scheme: light;
+}
