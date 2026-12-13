@@ -1,0 +1,67 @@
+<div class="container page">
+  <app-page-header title="Moj profil" subtitle="Uredi osebne podatke, geslo in obvestila."></app-page-header>
+
+  <div class="layout">
+    <app-account-sidebar></app-account-sidebar>
+
+    <section class="content">
+      <form class="box">
+        <h3><fa-icon [icon]="faUser" class="hi" />Osebni podatki</h3>
+        <div class="form-row">
+          <mat-form-field appearance="outline"><mat-label>Ime</mat-label><input matInput value="Janez" /></mat-form-field>
+          <mat-form-field appearance="outline"><mat-label>Priimek</mat-label><input matInput value="Novak" /></mat-form-field>
+        </div>
+        <div class="form-row">
+          <mat-form-field appearance="outline">
+            <mat-label>E-pošta</mat-label><input matInput type="email" value="janez.novak@mail.si" />
+            <fa-icon matSuffix [icon]="faEnvelope" />
+          </mat-form-field>
+          <mat-form-field appearance="outline">
+            <mat-label>Telefon</mat-label><input matInput type="tel" value="041 123 456" />
+            <fa-icon matSuffix [icon]="faPhone" />
+          </mat-form-field>
+        </div>
+        <mat-form-field appearance="outline" class="full">
+          <mat-label>Naslov za dostavo</mat-label><input matInput value="Glavna cesta 5, 1000 Ljubljana" />
+          <fa-icon matSuffix [icon]="faLocationDot" />
+        </mat-form-field>
+        <div class="form-row">
+          <mat-form-field appearance="outline"><mat-label>Velikost čevlja (EU)</mat-label><input matInput type="number" value="41" /></mat-form-field>
+          <mat-form-field appearance="outline">
+            <mat-label>Velikost dresa</mat-label>
+            <mat-select value="M">
+              <mat-option value="S">S</mat-option>
+              <mat-option value="M">M</mat-option>
+              <mat-option value="L">L</mat-option>
+              <mat-option value="XL">XL</mat-option>
+            </mat-select>
+          </mat-form-field>
+        </div>
+        <button matButton="filled" type="button"><fa-icon [icon]="faFloppyDisk" />Shrani spremembe</button>
+      </form>
+
+      <div class="two-boxes">
+        <form class="box">
+          <h3><fa-icon [icon]="faLock" class="hi" />Sprememba gesla</h3>
+          <mat-form-field appearance="outline" class="full"><mat-label>Trenutno geslo</mat-label><input matInput type="password" /></mat-form-field>
+          <mat-form-field appearance="outline" class="full"><mat-label>Novo geslo</mat-label><input matInput type="password" /></mat-form-field>
+          <mat-form-field appearance="outline" class="full"><mat-label>Ponovi novo geslo</mat-label><input matInput type="password" /></mat-form-field>
+          <button matButton="outlined" type="button"><fa-icon [icon]="faKey" />Spremeni geslo</button>
+        </form>
+
+        <div class="box">
+          <h3><fa-icon [icon]="faBell" class="hi" />Obvestila</h3>
+          <div class="toggles">
+            <mat-slide-toggle [checked]="true">E-pošta ob potrditvi izposoje</mat-slide-toggle>
+            <mat-slide-toggle [checked]="true">Opomnik dan pred vračilom</mat-slide-toggle>
+            <mat-slide-toggle>E-novice in akcije</mat-slide-toggle>
+          </div>
+          <hr />
+          <h3 class="danger">Brisanje računa</h3>
+          <p class="muted">Izbris računa je trajen in ga ni mogoče razveljaviti.</p>
+          <button matButton="outlined" type="button" class="danger-btn"><fa-icon [icon]="faTrashCan" />Izbriši račun</button>
+        </div>
+      </div>
+    </section>
+  </div>
+</div>

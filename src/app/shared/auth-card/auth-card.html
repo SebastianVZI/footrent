@@ -1,0 +1,20 @@
+<div class="container page">
+  <div class="auth">
+    <aside class="side">
+      <div class="logo"><fa-icon [icon]="faFutbol" class="ball" /> FOOT<span>RENT</span></div>
+      <h2>Igraj več,<br />plačaj manj.</h2>
+      <ul>
+        <li><fa-icon [icon]="faCircleCheck" class="ok" /> Izposoja že od 1 dneva</li>
+        <li><fa-icon [icon]="faCircleCheck" class="ok" /> Pregled vseh izposoj na enem mestu</li>
+        <li><fa-icon [icon]="faCircleCheck" class="ok" /> Hitrejša rezervacija opreme</li>
+        <li><fa-icon [icon]="faCircleCheck" class="ok" /> Ekskluzivni popusti za člane</li>
+      </ul>
+    </aside>
+
+    <section class="form-side">
+      <h1>{{ title() }}</h1>
+      <p class="sub">{{ subtitle() }}</p>
+      <ng-content></ng-content>
+    </section>
+  </div>
+</div>

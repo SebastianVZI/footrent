@@ -1,0 +1,24 @@
+<div class="container page">
+  <div class="confirm box">
+    <fa-icon [icon]="faCircleCheck" class="check" />
+    <h1>Rezervacija oddana!</h1>
+    <p class="muted">Hvala, Janez. Tvojo rezervacijo bomo pregledali in potrdili v najkrajšem času. Potrditev boš prejel tudi po e-pošti.</p>
+
+    <div class="details">
+      <div class="head">
+        <strong>Izposoja #1047</strong>
+        <app-status-badge text="V obdelavi" type="yellow"></app-status-badge>
+      </div>
+      <div class="summary-line"><span>Termin</span><span>18. 12. – 20. 12. 2026</span></div>
+      <div class="summary-line"><span>Prevzem</span><span>Osebni prevzem, Ljubljana</span></div>
+      <div class="summary-line"><span>Oprema</span><span>3 kosi</span></div>
+      <div class="summary-line"><span>Varščina</span><span>40,00 €</span></div>
+      <div class="summary-line total"><span>Skupaj</span><span>67,90 €</span></div>
+    </div>
+
+    <div class="buttons">
+      <a matButton="filled" routerLink="/moje-izposoje" class="big"><fa-icon [icon]="faCalendarDays" />Moje izposoje</a>
+      <a matButton="outlined" routerLink="/katalog" class="big"><fa-icon [icon]="faArrowLeft" />Nazaj v katalog</a>
+    </div>
+  </div>
+</div>
