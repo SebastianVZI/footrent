@@ -1,0 +1,7 @@
+.rental { background: var(--white); border-radius: var(--radius); box-shadow: var(--shadow); padding: 20px 24px; border-left: 4px solid var(--accent); }
+.head { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+.items { margin: 10px 0; }
+.meta { display: flex; justify-content: space-between; color: var(--muted); }
+.meta strong { color: var(--text); font-family: 'Oswald', sans-serif; font-size: 20px; }
+.actions { margin-top: 14px; }
+.hidden { display: none; }

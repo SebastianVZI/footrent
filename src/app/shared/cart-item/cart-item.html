@@ -1,0 +1,12 @@
+<div class="item">
+  <div class="thumb">{{ emoji() }}</div>
+  <div class="text">
+    <strong>{{ name() }}</strong>
+    <span>{{ details() }}</span>
+  </div>
+  <div class="qty">
+    <button type="button" aria-label="Manj"><fa-icon [icon]="faMinus" /></button><span>1</span><button type="button" aria-label="Več"><fa-icon [icon]="faPlus" /></button>
+  </div>
+  <div class="price">{{ price() }} €</div>
+  <button matIconButton type="button" class="danger" aria-label="Odstrani"><fa-icon [icon]="faTrashCan" /></button>
+</div>

@@ -1,0 +1,14 @@
+<article class="rental">
+  <div class="head">
+    <strong>Izposoja {{ code() }}</strong>
+    <app-status-badge [text]="status()" [type]="statusType()"></app-status-badge>
+  </div>
+  <p class="items">{{ items() }}</p>
+  <div class="meta">
+    <span><fa-icon [icon]="faCalendarDays" /> {{ dates() }}</span>
+    <strong>{{ price() }} €</strong>
+  </div>
+  <div class="actions" [class.hidden]="!cancellable()">
+    <button matButton="outlined" type="button"><fa-icon [icon]="faXmark" />Prekliči izposojo</button>
+  </div>
+</article>

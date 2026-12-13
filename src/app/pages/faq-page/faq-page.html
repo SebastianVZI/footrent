@@ -1,0 +1,35 @@
+<div class="container page">
+  <app-page-header title="Pogosta vprašanja" subtitle="Odgovori na najpogostejša vprašanja o izposoji opreme."></app-page-header>
+
+  <mat-accordion class="faq">
+    <mat-expansion-panel [expanded]="true">
+      <mat-expansion-panel-header><mat-panel-title><fa-icon [icon]="faCircleQuestion" class="q" />Kako dolgo si lahko izposodim opremo?</mat-panel-title></mat-expansion-panel-header>
+      <p>Najkrajša izposoja traja 1 dan, najdaljša 30 dni. Izposojo lahko podaljšaš v razdelku Moje izposoje.</p>
+    </mat-expansion-panel>
+    <mat-expansion-panel>
+      <mat-expansion-panel-header><mat-panel-title><fa-icon [icon]="faCircleQuestion" class="q" />Ali je izposojena oprema higiensko očiščena?</mat-panel-title></mat-expansion-panel-header>
+      <p>Da. Vsak kos opreme po vrnitvi očistimo, razkužimo in pregledamo, preden ga ponovno izposodimo.</p>
+    </mat-expansion-panel>
+    <mat-expansion-panel>
+      <mat-expansion-panel-header><mat-panel-title><fa-icon [icon]="faCircleQuestion" class="q" />Kaj je varščina in kdaj jo dobim nazaj?</mat-panel-title></mat-expansion-panel-header>
+      <p>Varščina je znesek, ki ga plačaš ob prevzemu. Vrnemo jo v celoti, ko opremo vrneš nepoškodovano.</p>
+    </mat-expansion-panel>
+    <mat-expansion-panel>
+      <mat-expansion-panel-header><mat-panel-title><fa-icon [icon]="faCircleQuestion" class="q" />Kaj če opremo poškodujem?</mat-panel-title></mat-expansion-panel-header>
+      <p>Manjša obraba je pričakovana. Pri večji poškodbi se strošek popravila odšteje od varščine.</p>
+    </mat-expansion-panel>
+    <mat-expansion-panel>
+      <mat-expansion-panel-header><mat-panel-title><fa-icon [icon]="faCircleQuestion" class="q" />Ali lahko opremo izposodimo kot klub?</mat-panel-title></mat-expansion-panel-header>
+      <p>Seveda. Za klube nudimo sete dresov, žog in opreme za trening s posebnim popustom.</p>
+    </mat-expansion-panel>
+  </mat-accordion>
+
+  <h2 class="terms-title"><fa-icon [icon]="faFileContract" class="q" />Pogoji izposoje</h2>
+  <ol class="terms box">
+    <li>Izposoja je mogoča samo registriranim uporabnikom, starejšim od 18 let (za mladoletne odda rezervacijo starš).</li>
+    <li>Rezervacija je veljavna, ko jo potrdi administrator.</li>
+    <li>Ob prevzemu se plača izposoja in varščina.</li>
+    <li>Zamuda pri vračilu se obračuna po dnevni ceni izposoje.</li>
+    <li>Brezplačen preklic je mogoč do 24 ur pred začetkom izposoje.</li>
+  </ol>
+</div>

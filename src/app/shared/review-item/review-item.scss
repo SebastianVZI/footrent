@@ -1,0 +1,6 @@
+.review { padding: 16px 0; border-bottom: 1px solid var(--border); }
+.head { display: flex; gap: 12px; align-items: center; }
+.avatar { width: 40px; height: 40px; border-radius: 50%; background: var(--black); color: var(--white); display: flex; align-items: center; justify-content: center; font-weight: 700; }
+.stars { color: #f5b400; font-size: 14px; }
+.stars span { color: var(--muted); margin-left: 6px; }
+p { margin: 10px 0 0; color: #444; }

@@ -1,0 +1,5 @@
+.page-header { margin-bottom: 24px; }
+.crumbs { margin-bottom: 6px; }
+h1 { font-size: clamp(28px, 4vw, 40px); margin: 0; }
+.subtitle { color: var(--muted); margin: 6px 0 0; }
+.subtitle:empty { display: none; }
