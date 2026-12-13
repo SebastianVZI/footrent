@@ -201,13 +201,13 @@ Orodje: **GitHub Projects** (stolpci *Načrtovano / V delu / Zaključeno*). Pove
 ### 1. teden – Načrtovanje
 - **Načrtovano:** ideja, opis, vloge, podatkovni model, osnutki zaslonov, seznam komponent, tabla z nalogami, Angular projekt.
 - **Izdelano:** README z načrtom, Angular projekt, seznam komponent in poti.
-- **Težave:** _(dopolni)_
+- **Težave:** določiti obseg aplikacije, da je dovolj velika za delitev na komponente in poznejši zaledni del, a izvedljiva v šestih tednih.
 - **Naslednji koraki:** izdelava komponent in osnovne postavitve.
 
 ### 2. teden – Osnovna struktura s komponentami
 - **Načrtovano:** ustvarjanje komponent z Angular CLI, glava, navigacija, noga, glavne strani.
 - **Izdelano:** 20 komponent, usmerjanje med 10 prikazi, statična vsebina brez `@if`/`@for`, večkratna uporaba ProductCard, CategoryCard in SectionTitle.
-- **Težave:** _(dopolni)_
+- **Težave:** ker `@if` in `@for` še nista bila dovoljena, je bilo treba ponavljajoče se kartice (npr. ProductCard) v predloge vstaviti ročno, s statično vsebino.
 - **Naslednji koraki:** razširitev zaslonov, nove skupne komponente (RentalItem, StatCard, StatusBadge).
 
 ### 3. teden – Razširitev uporabniškega vmesnika
@@ -221,7 +221,7 @@ Orodje: **GitHub Projects** (stolpci *Načrtovano / V delu / Zaključeno*). Pove
   - moje izposoje: profilni meni, statistika, aktivne in zaključene izposoje,
   - administracija: statusi zaloge, čakajoče rezervacije, obrazec za dodajanje opreme,
   - preverjena prilagoditev za mobilne zaslone (media queries pri 900 px, 768 px in 480 px).
-- **Težave:** _(dopolni)_
+- **Težave:** prilagoditev za telefon: mreže kartic in obrazci so se na ozkih zaslonih prelivali, zato so bili potrebni dodatni prelomi (media queries).
 - **Naslednji koraki:** pregled podvajanja CSS, dodelava vizualne hierarhije in uporabniške izkušnje.
 
 ### 4. teden – Dodelava komponent in oblikovanja
@@ -234,7 +234,7 @@ Orodje: **GitHub Projects** (stolpci *Načrtovano / V delu / Zaključeno*). Pove
   - katalog: aktivni filtri (»chips«), oštevilčenje strani, stranska vrstica s filtri ostane vidna med drsenjem,
   - UX: lepljiva navigacija, označena aktivna stran v glavi in profilnem meniju, viden fokus pri tipkovnici, `aria-label` na iskalniku.
 - **Primerjava z načrtom:** vsi načrtovani prikazi iz 1. tedna so izdelani; dodani so še FAQ, 404, profil in potrditev.
-- **Težave:** _(dopolni)_
+- **Težave:** isti slogi (drobtinice, tabele, gumbi, obrazci) so bili podvojeni v več komponentah; poiskati jih je bilo treba in jih premakniti v skupne razrede.
 - **Naslednji koraki:** namestitev Angular Material in Font Awesome ter zamenjava emoji ikon s `<fa-icon>`.
 
 ### 5. teden – Angular Material in Font Awesome
@@ -259,7 +259,8 @@ Orodje: **GitHub Projects** (stolpci *Načrtovano / V delu / Zaključeno*). Pove
   - odpravljene napake: podstrani so bile zamaknjene 20 px levo od glave (`.page` je povozil stranski odmik `.container`), mreža kartic je na široki strani naredila 5 stolpcev in pustila prazen prostor (zdaj 4 → 3 → 2 stolpca), značka na košarici je bila v Material 3 le pika (zdaj prikaže številko), poravnava gumba »Račun« v glavi, prelom gumba v pasu za e-novice na telefonu, prelom povezave »Prikaži vse« pod dolgimi naslovi, ozadje Material tabele,
   - posnetki zaslona v `docs/screenshots/`,
   - osnutek predstavitve v `docs/PREDSTAVITEV.md`.
-- **Težave:** _(dopolni)_
+  - vse CSS datoteke komponent in `styles.css` pretvorjene v SCSS (`.scss`), Angular CLI nastavljen, da nove komponente ustvari s SCSS.
+- **Težave:** napake v postavitvi, odkrite pri pregledu na računalniku in telefonu (zamaknjene podstrani, prazen prostor v mreži kartic, značka na košarici), opisane zgoraj.
 - **Naslednji koraki:** razvoj zalednega dela (glej poglavje 13).
 
 ## 11. Preverjanje tehničnih zahtev
@@ -309,8 +310,8 @@ Vsi posnetki so v mapi [`docs/screenshots/`](docs/screenshots/).
 | GET | `/api/uporabniki` | seznam uporabnikov | administrator |
 
 ## 14. Oddaja (Moodle)
-- [ ] povezava do Git repozitorija (brez `node_modules`)
-- [ ] README.md (ta dokument)
+- [x] povezava do Git repozitorija (brez `node_modules`)
+- [x] README.md (ta dokument)
 - [ ] osnutki zaslonov (`docs/osnutki/` ali povezava do Figme)
 - [ ] posnetek zaslona table z nalogami (GitHub Projects / Trello)
-- [ ] posnetki končnega vmesnika (`docs/screenshots/`)
+- [x] posnetki končnega vmesnika (`docs/screenshots/`)
