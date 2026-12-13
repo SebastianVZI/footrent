@@ -195,7 +195,17 @@ ng build           # produkcijska izgradnja v dist/
 Zahteve: Node.js 20+ in Angular CLI (`npm install -g @angular/cli`).
 
 ## 9. Organizacija dela
-Orodje: **GitHub Projects** (stolpci *Načrtovano / V delu / Zaključeno*). Povezava: _(dopolni)_
+Načrt dela z nalogami po tednih (naslov, opis, rok, stanje *Načrtovano / V delu / Zaključeno*) je v [`docs/nacrt-dela.md`](docs/nacrt-dela.md).
+
+### Osnutki zaslonov
+Osnutki glavnih zaslonov so v mapi [`docs/osnutki/`](docs/osnutki/):
+
+| | |
+|---|---|
+| ![Domov](docs/osnutki/01-domov.png) | ![Katalog](docs/osnutki/02-katalog.png) |
+| ![Podrobnosti opreme](docs/osnutki/03-podrobnosti-opreme.png) | ![Košarica](docs/osnutki/04-kosarica.png) |
+| ![Prijava in registracija](docs/osnutki/05-prijava-registracija.png) | ![Moje izposoje](docs/osnutki/06-moje-izposoje.png) |
+| ![Administracija](docs/osnutki/07-administracija.png) | ![Domov – telefon](docs/osnutki/08-domov-telefon.png) |
 
 ## 10. Tedenski dnevnik
 ### 1. teden – Načrtovanje
@@ -274,7 +284,7 @@ Orodje: **GitHub Projects** (stolpci *Načrtovano / V delu / Zaključeno*). Pove
 | Font Awesome | vsaj 5 ikon prek TypeScripta |  več kot 40 ikon, `<fa-icon>`, brez CDN in `<i class>` |
 | Oblikovanje | enoten slog, prilagoditev telefonu |  skupne barve in pisave, media queries 1100/900/768/480 px |
 | Dokumentacija | urejen README.md |  ta dokument |
-| Organizacija | tedensko načrtovanje |  dnevnik zgoraj + GitHub Projects |
+| Organizacija | tedensko načrtovanje |  dnevnik zgoraj + `docs/nacrt-dela.md` |
 
 ## 12. Posnetki zaslona
 Vsi posnetki so v mapi [`docs/screenshots/`](docs/screenshots/).
@@ -312,6 +322,6 @@ Vsi posnetki so v mapi [`docs/screenshots/`](docs/screenshots/).
 ## 14. Oddaja (Moodle)
 - [x] povezava do Git repozitorija (brez `node_modules`)
 - [x] README.md (ta dokument)
-- [ ] osnutki zaslonov (`docs/osnutki/` ali povezava do Figme)
-- [ ] posnetek zaslona table z nalogami (GitHub Projects / Trello)
+- [x] osnutki zaslonov (`docs/osnutki/`)
+- [x] načrt dela (`docs/nacrt-dela.md`)
 - [x] posnetki končnega vmesnika (`docs/screenshots/`)
